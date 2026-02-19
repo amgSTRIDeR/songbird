@@ -10,14 +10,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/rolling-scopes-school/amgstrider-JSFE2022Q3.git"
+    "url": "git+https://github.com/amgSTRIDeR/songbird.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/rolling-scopes-school/amgstrider-JSFE2022Q3/issues"
+    "url": "https://github.com/amgSTRIDeR/songbird/issues"
   },
-  "homepage": "https://github.com/rolling-scopes-school/amgstrider-JSFE2022Q3#readme",
+  "homepage": "https://amgstrider.github.io/songbird/",
   "devDependencies": {
     "@babel/core": "^7.19.3",
     "@babel/preset-env": "^7.19.4",
@@ -27,6 +27,7 @@
     "gh-pages": "^4.0.0",
     "html-loader": "^4.2.0",
     "html-webpack-plugin": "^5.5.0",
+    "sass": "^1.93.2",
     "sass-loader": "^13.1.0",
     "style-loader": "^3.3.1",
     "webpack": "^5.74.0",
