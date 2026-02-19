@@ -1,0 +1,166 @@
+.start {
+  position: relative;
+
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  height: 60vw;
+  width: 100%;
+  padding-left: 5%;
+  padding-right: 5%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.start_theme-color_dark {
+  background-color: #141c24;
+}
+
+.start_theme-color_light {
+  background-color: #ffffff;
+}
+
+.start__preheader {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  padding: 0;
+  margin: 0 auto 0 auto;
+
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+
+  font-size: calc(0.746vw + 11.31px);
+}
+
+.start__preheader_theme-color_dark,
+.start__header_theme-color_dark {
+  color: #ffffff;
+  -webkit-text-stroke: 1px #000000;
+}
+
+.start__preheader_theme-color_light,
+.start__header_theme-color_light {
+  color: #141c24;
+  -webkit-text-stroke: 0.3px #ffffff;
+}
+
+.start__preheader_lang_ru::after {
+  content: "Музыкальная викторина по видеоиграм";
+}
+
+.start__preheader_lang_en::after {
+  content: "Music video games quiz";
+}
+
+.start__header {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  padding: 0;
+  margin: 0 auto 0 auto;
+
+  text-align: center;
+  font-family: 'Aire Exterior', sans-serif;
+  font-size: calc(2.985vw + 9.25px);
+}
+
+.start__header_lang_ru::after {
+  content: "Сможешь ли ты найти знакомые мелодии?";
+}
+
+.start__header_lang_en::after {
+  content: "Would you meet your favourite melody?";
+}
+
+.start__button {
+  position: relative;
+  z-index: 2;
+
+  display: block;
+  width: calc(11.527vw + 58.50px);
+  height: calc(2.824vw + 13.83px);
+  margin-top: calc(7.023vw - 17.28px);
+  margin-left: auto;
+  margin-right: auto;
+
+  text-align: center;
+  font-family: 'Aire Exterior', sans-serif;
+  font-size: calc(0.746vw + 11.31px);
+
+  clip-path: polygon(0 0, 90% 0%, 100% 40%, 100% 80%, 100% 100%, 20% 100%, 0 100%);
+  border: none;
+  background-repeat: no-repeat;
+  background-size: contain;
+  cursor: pointer;
+
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+  }
+}
+
+.start__button_theme-color_dark {
+  color: #141c24;
+  background-color: #fff;
+
+  &:active {
+    background-color: #09bdf2;
+  }
+}
+
+.start__button_theme-color_light {
+  color: #ffffff;
+  background-color: #141c24;
+
+  &:active {
+    background-color: #0443f2;
+  }
+}
+
+.start__button_lang_ru::after {
+  content: 'Я заинтересован'
+}
+
+.start__button_lang_en::after {
+  content: 'I am intrested'
+}
+
+.start__container {
+  position: absolute;
+  z-index: 1;
+
+  width: 90vw;
+  height: 50.6vw;
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+
+  background-color: #000;
+  border-radius: 3vw;
+}
+
+.start__container_theme-color_dark {
+  outline: 1px solid #57d6ff;
+  box-shadow: 0 0 3.6vw #09bdf2;
+}
+
+.start__container_theme-color_light {
+  outline: 1px solid #0443f2;
+  box-shadow: 0 0 3.6vw #0443f2;
+}
+
+.start__video {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  border-radius: 3vw;
+}

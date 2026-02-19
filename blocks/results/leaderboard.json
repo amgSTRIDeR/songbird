@@ -1,0 +1,26 @@
+[
+  {
+    "name": "STRIDeR",
+    "score": "1",
+    "rank_en": "Cube",
+    "rank_ru": "Куб",
+    "rank_image": "assets/cube.png",
+    "avatar": "assets/avatar1.jpg"
+  },
+  {
+    "name": "max",
+    "score": "7",
+    "rank_en": "Courier",
+    "rank_ru": "Курьер",
+    "rank_image": "assets/courier.png",
+    "avatar": "assets/avatar2.jpg"
+  },
+  {
+    "name": "Vi",
+    "score": "22",
+    "rank_en": "Assassin",
+    "rank_ru": "Ассассин",
+    "rank_image": "assets/assassin.png",
+    "avatar": "assets/avatar5.jpg"
+  }
+]

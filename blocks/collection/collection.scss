@@ -1,0 +1,43 @@
+.collection-section {
+  position: relative;
+  z-index: 2;
+  width: calc(90vw - (100vw - 100%));
+  padding-left: 5vw;
+  padding-right: 5vw;
+  padding-bottom: 1vw;
+
+  & .information {
+    margin-top: 2vw;
+  }
+
+  & .volume-control__icon,
+  & .volume-control {
+    width: calc(1.630vw + 8.70px);
+    height: calc(1.630vw + 8.70px);
+  }
+
+  @media (max-width: 900px) {
+    & .volume-control__icon,
+    & .volume-control {
+      width: calc(3.704vw + 6.67px);
+      height: calc(3.704vw + 6.67px);
+    }
+  }
+}
+
+.collection-section_theme-color_dark {
+  background-color: #141c24;
+  color: #ffffff;
+}
+
+.collection-section_theme-color_light {
+  background-color: #ffffff;
+  color: #141c24;
+}
+
+.collection-section__header {
+  text-align: center;
+  font-family: 'Aire Exterior', sans-serif;
+  font-size: calc(3.247vw + 8.31px);
+  text-transform: uppercase;
+}

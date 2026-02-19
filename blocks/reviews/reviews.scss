@@ -1,0 +1,248 @@
+
+.reviews-section {
+  position: relative;
+
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  height: 50vw;
+  width: 100%;
+  padding-right: 5%;
+  padding-left: 5%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: 5%;
+
+  @media (max-width: 700px) {
+    height: 200vw;
+  }
+}
+
+.reviews-section_theme-color_dark {
+  background-color: #141c24;
+}
+
+.reviews-section_theme-color_light {
+  background-color: #ffffff;
+}
+
+.reviews-section__header {
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-size: calc(0.130vw + 13.53px);
+  text-transform: capitalize;
+}
+
+.reviews-section__header_theme-color_dark {
+  color: #57d6ff;
+}
+
+.reviews-section__header_theme-color_light {
+  color: #0443f2;
+}
+
+.reviews-section__header_theme-color_dark::before {
+  position: absolute;
+  content: "";
+  top: 10px;
+  left: -70px;
+
+  width: 50px;
+  height: 1px;
+  background-color: #57d6ff;
+}
+
+.reviews-section__header_theme-color_light::before {
+  position: absolute;
+  content: "";
+  top: 13px;
+  left: -70px;
+
+  width: 50px;
+  height: 1px;
+  background-color: #0443f2;
+}
+
+.reviews-section__header_lang_ru::after {
+  content: "отзывы";
+}
+
+.reviews-section__header_lang_en::after {
+  content: "reviews";
+}
+
+.reviews-section__reviews-header {
+  margin: 0;
+
+  font-family: "Aire Exterior", sans-serif;
+  font-size: calc(0.519vw + 29.13px);
+  text-align: center;
+}
+
+.reviews-section__reviews-header_lang_ru::after {
+  content: "Делимся впечатлениями";
+}
+
+.reviews-section__reviews-header_lang_en::after {
+  content: "Impressions about us";
+}
+
+.reviews-section__reviews-header_theme-color_dark {
+  color: #ffffff;
+}
+
+.reviews-section__reviews-header_theme-color_light {
+  color: #141c24;
+}
+
+.reviews-section__wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 90%;
+  padding: 0;
+
+  list-style: none;
+
+  @media (max-width: 700px) {
+    flex-direction: column;
+  }
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 30%;
+  height: 100%;
+
+  border-radius: 2%;
+
+  @media (max-width: 700px) {
+    width: 80vw;
+    height: 30%;
+  }
+}
+
+.review-card_theme-color_dark:nth-child(odd),
+.review-card_theme-color_light:nth-child(even) {
+  background-color: #141c24;
+  outline: 1px solid #57d6ff;
+  box-shadow: 0 0 15px #09bdf2;
+  color: #ffffff;
+}
+
+.review-card_theme-color_dark:nth-child(even),
+.review-card_theme-color_light:nth-child(odd) {
+  background-color: #ffffff;
+  outline: 1px solid #0443f2;
+  box-shadow: 0 0 15px #0443f2;
+  color: #141c24;
+}
+
+.review-card__name {
+  margin: 3% 0 0 0;
+
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  font-size: calc(1.500vw + 7.50px);
+
+  text-align: center;
+
+  @media (max-width:700px) {
+    font-size: calc(5.294vw - 1.06px);
+  }
+}
+
+.review-card:nth-child(1) .review-card__name_lang_ru::after {
+  content: 'Джон Шепард';
+}
+
+.review-card:nth-child(1) .review-card__name_lang_en::after {
+  content: 'John Shepard';
+}
+
+.review-card:nth-child(2) .review-card__name_lang_ru::after {
+  content: 'Марио';
+}
+
+.review-card:nth-child(2) .review-card__name_lang_en::after {
+  content: 'Mario';
+}
+
+.review-card:nth-child(3) .review-card__name_lang_ru::after {
+  content: 'Геральт';
+}
+
+.review-card:nth-child(3) .review-card__name_lang_en::after {
+  content: 'Gerald';
+}
+
+
+.review-card__review {
+  margin: 2%;
+
+  font-family: 'Roboto', sans-serif;
+  font-weight: 300;
+  font-size: calc(0.500vw + 10.50px);
+  text-align: center;
+
+  @media (max-width:700px) {
+    font-size: calc(1.765vw + 7.65px);
+  }
+}
+
+.review-card:nth-child(1) .review-card__review_lang_ru::after {
+  content: 'Это моя любимая викторина на цитадели';
+}
+
+.review-card:nth-child(1) .review-card__review_lang_en::after {
+  content: 'This is my favourite quiz on the citadel';
+}
+
+.review-card:nth-child(2) .review-card__review_lang_ru::after {
+  content: 'Так заигрался что забыл в каком замке моя принцесса';
+}
+
+.review-card:nth-child(2) .review-card__review_lang_en::after {
+  content: 'I played so much that I forgot in which castle my princess is';
+}
+
+.review-card:nth-child(3) .review-card__review_lang_ru::after {
+  content: 'Никак вы б**** не научитесь';
+}
+
+.review-card:nth-child(3) .review-card__review_lang_en::after {
+  content: 'You never f****** learn';
+}
+
+.review-card__img {
+  height: 100%;
+  width: 90%;
+  margin-bottom: 1%;
+
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center center;
+}
+
+.review-card:nth-child(1) .review-card__img {
+  background-image: url('../../assets/img/shepard.png');
+}
+
+.review-card:nth-child(2) .review-card__img {
+  background-image: url('../../assets/img/mario.png');
+}
+
+.review-card:nth-child(3) .review-card__img {
+  margin-bottom: 0;
+
+  background-image: url('../../assets/img/geralt.png');
+}

@@ -1,0 +1,249 @@
+.results-section {
+  width: calc(90vw - (100vw - 100%));
+  padding-top: 1vw;
+  padding-bottom: 1vw;
+  padding-left: 5vw;
+  padding-right: 5vw;
+  margin: 0;
+
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: calc(0.909vw + 12.73px);
+
+  & .leaderboard {
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 0.5vw 1vw;
+    background-color: rgba(218, 218, 218, 0.103);
+  }
+
+  & .leaderboard__thead {
+    height: 3vw;
+
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: calc(0.909vw + 12.73px);
+
+    background-color: #57d6ff;
+  }
+
+  & .leaderboard__score {
+    width: 10vw;
+    height: 10vw;
+
+    text-align: center;
+    font-family: "Pulsar Original", sans-serif;
+    font-size: calc(2.597vw + 10.65px);
+  }
+
+  & .leaderboard__name {
+    text-align: center;
+    font-family: "Pulsar Original", sans-serif;
+    font-size: calc(2.597vw + 10.65px);
+  }
+
+  & .results-message {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+      "text text text"
+      "back image again";
+
+    margin-bottom: 2vw;
+    justify-content: space-between;
+    align-items: center;
+    width: 90vw;
+
+    text-align: center;
+    font-family: "Pulsar Original", sans-serif;
+    font-size: calc(3.247vw + 8.31px);
+  }
+
+  & .results-message__text {
+    margin: 0;
+
+    grid-area: text;
+  }
+
+  & .results-message__img {
+    width: 20vw;
+    height: 20vw;
+    justify-self: center;
+
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+  }
+
+  & .results-message__button-back {
+    width: calc(1.299vw + 15.32px);
+    height: calc(1.299vw + 15.32px);
+    margin: 0;
+    padding: 0;
+    justify-self: center;
+
+    background-image: url("../../assets/icons/arrow-back.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center center;
+  }
+
+  & .results-message__button-again {
+    width: calc(11.527vw + 58.50px);
+    height: calc(2.824vw + 13.83px);
+    justify-self: center;
+
+    text-align: center;
+    font-family: 'Aire Exterior', sans-serif;
+    font-size: calc(2.013vw + 11.75px);
+
+    clip-path: polygon(0 0, 90% 0%, 100% 40%, 100% 80%, 100% 100%, 20% 100%, 0 100%);
+    border: none;
+    background-repeat: no-repeat;
+    background-size: contain;
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.05);
+      transition: transform 0.3s ease;
+    }
+  }
+}
+
+.results-section_theme-color_dark {
+  background-color: #141c24;
+
+  & .results-message,
+  & .leaderboard__thead {
+    color: #ffffff;
+  }
+
+  & .leaderboard__rank,
+  & .results-message__img {
+    filter: drop-shadow(0 0 0.5vw #09bdf2);
+  }
+
+  & .leaderboard__name,
+  & .leaderboard__score {
+    color: #ffffff;
+  }
+
+  & .results-message__button-back {
+    transition: all 0.3s ease;
+
+    &:hover {
+      filter: invert(68%) sepia(82%) saturate(1619%) hue-rotate(173deg) brightness(108%) contrast(109%);
+    }
+  }
+
+  & .results-message__button-again {
+    color: #141c24;
+    background-color: #fff;
+
+    &:active {
+      background-color: #09bdf2;
+    }
+  }
+}
+
+.results-section_theme-color_light {
+  background-color: #ffffff;
+
+  & .leaderboard__thead {
+    color: #141c24;
+  }
+
+  & .leaderboard__rank,
+  & .results-message__img {
+    filter: drop-shadow(0 0 0.5vw #0443f2);
+  }
+
+  & .leaderboard__name,
+  & .leaderboard__score {
+    color: #141c24;
+  }
+
+  & .results-message__button-back {
+    filter: invert(90%) sepia(33%) saturate(2052%) hue-rotate(178deg) brightness(100%) contrast(100%);
+
+    transition: all 0.3s ease;
+
+    &:hover {
+      filter: invert(33%) sepia(99%) saturate(7496%) hue-rotate(226deg) brightness(93%) contrast(106%);
+    }
+  }
+
+  & .results-message__button-again {
+    color: #ffffff;
+    background-color: #141c24;
+
+    &:active {
+      background-color: #0443f2;
+    }
+  }
+}
+
+.results-section_lang_ru {
+  & .leaderboard__th:nth-child(1)::after {
+    content: 'Игрок';
+  }
+
+  & .leaderboard__th:nth-child(2)::after {
+    content: 'Счет';
+  }
+
+  & .leaderboard__th:nth-child(3)::after {
+    content: 'Ранг';
+  }
+
+  & .results-message__button-again::after {
+    content: 'Играть снова'
+  }
+}
+
+.results-section_lang_en {
+  & .leaderboard__th:nth-child(1)::after {
+    content: 'Gamer';
+  }
+
+  & .leaderboard__th:nth-child(2)::after {
+    content: 'Score';
+  }
+
+  & .leaderboard__th:nth-child(3)::after {
+    content: 'Rank';
+  }
+
+  & .results-message__button-again::after {
+    content: 'Try again'
+  }
+}
+
+.leaderboard__rank {
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.leaderboard__user {
+  width: 25vw;
+  height: 10vw;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.leaderboard__avatar {
+  width: 6vw;
+  height: 6vw;
+
+  border-radius: 5vw;
+  outline: 1px solid #57d6ff;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+}

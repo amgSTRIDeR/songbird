@@ -1,0 +1,302 @@
+{
+  "action": [
+    {
+      "name": "Assassin's Creed II",
+      "track_name": "Home in Florence",
+      "track_link": "assets/Home in Florence.mp3",
+      "image": "assets/assassins-creed-2.jpg",
+      "description_ru": "В рамках сюжетной кампании Дезмонд Майлс, главный герой сюжетной линии в настоящем времени переживает воспоминания своего дальнего предка — Эцио Аудиторе, молодого флорентийского аристократа. Игрок побывает в Италии эпохи Возрождения (события игры происходят с 1476 по 1499 год) и встретится с выдающимися людьми того времени.",
+      "description_en": "The game's plot is set in a fictional history of real-world events and follows the millennia-old struggle between the Assassins, who fight to preserve peace and free will, and the Templars, who desire peace through control."
+    },
+    {
+      "name": "Battlefield 1942",
+      "track_name": "Vehicle 4",
+      "track_link": "assets/Vehicle 4.mp3",
+      "image": "assets/battlefield-1942.jpg",
+      "description_ru": "Игровой процесс состоит из захвата и удержания контрольных точек — специальных мест на карте. Тот, кто контролирует такую точку, может использовать её, чтобы войти в игру, после того, как его убили; в начале игры или по своему желанию. На некоторых контрольных точках генерируется боевая техника (танки, бронетранспортёры, внедорожники, самолёты, самоходные орудия).",
+      "description_en": "In-game, players assume the role of one of five classes of infantry: Scout, Assault, Anti-Tank, Medic, and Engineer. Players also have the ability to fly various World War II fighter aircraft and bombers, navigate capital ships, submarines, and aircraft carriers, man coastal artillery defenses, drive tanks, APCs and jeeps, and take control of anti-aircraft guns and mounted machine guns"
+    },
+    {
+      "name": "Bioshock",
+      "track_name": "Welcome to Rapture",
+      "track_link": "assets/bioshock.mp3",
+      "image": "assets/bioshock.jpg",
+      "description_ru": "Действие BioShock происходит в 1960 году. Главный герой, молодой человек по имени Джек, в результате авиакатастрофы попадает в подводный город Восторг, скрытый на дне Атлантического океана. Восторг был создан миллионером Эндрю Райаном в качестве идеального, с его точки зрения, общества. Однако, открытие вещества под названием «АДАМ», дающего людям сверхчеловеческие силы, а также все более сомнительная политика Райана, установившего вопреки собственной философии в городе жестокую диктатуру, раскололо общество Восторга и в конечном счёте привело к гражданской войне и падению утопии.",
+      "description_en": "The game is set in 1960, and follows Jack who discovers the underwater city of Rapture. Built by business magnate Andrew Ryan to be an isolated utopia, the discovery of ADAM, a genetic material which grants superhuman powers, initiated the city's turbulent decline. Jack attempts to escape, fighting ADAM-obsessed enemies and Big Daddies, while engaging with the few sane humans that remain and learning of Rapture's past. The player, as Jack, can defeat foes in several ways by using weapons, utilizing plasmids that give unique powers, and by turning Rapture's defenses against them."
+    },
+    {
+      "name": "Metro Exodus",
+      "track_name": "Exodus",
+      "track_link": "assets/metro.mp3",
+      "image": "assets/metro.jpg",
+      "description_ru": "Действия проходят на постапокалиптических пустошах территории Российской Федерации и в Республике Казахстан, где игрок должен справляться с новыми опасностями мира и участвовать в борьбе против мутировавших существ, а также враждебно настроенных людей. ",
+      "description_en": "Set in the post-apocalyptic wasteland of the former Russian Federation and Republic of Kazakhstan, the player must cope with the new hazards and engage in combat against mutated creatures as well as hostile humans.The player wields an arsenal of hand-made weaponry which can be customised through scavenging materials and a crafting system. The game features a mixture of linear levels and sandbox environments."
+    },
+    {
+      "name": "Far Cry 5",
+      "track_name": "Appeal",
+      "track_link": "assets/farcry5.mp3",
+      "image": "assets/farcry5.jpg",
+      "description_ru": "Действие игры разворачивается в вымышленном округе Хоуп, штат Монтана, где правит лжепророк по имени Иосиф Сид (Грег Брайк). Он считает, что был избран, чтобы защитить людей от «неизбежного краха», создав общество под названием «Врата Эдема». На словах, эта организация существовала для того, чтобы привести народ к спасению, на деле же Сид является радикальным лидером, а «Врата Эдема» — это религиозная секта.",
+      "description_en": "Set in Hope County, a fictional region of Montana, United States, the game revolves around the Project at Eden's Gate, a doomsday cult that has taken over the county at the command of its charismatic and powerful leader, Joseph Seed."
+    },
+    {
+      "name": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+      "track_name": "Fighting Unknown",
+      "track_link": "assets/stalker.mp3",
+      "image": "assets/stalker.jpg",
+      "description_ru": "В соответствии с сюжетом игры, в результате новой катастрофы вокруг электростанции появились опасные «аномалии» и мутанты, а также чудесные «артефакты». В Зоне действуют «сталкеры» — авантюристы, наёмники и охотники за артефактами, как одиночки, так и целые вооружённые группировки; главный герой игры Меченый — один из таких сталкеров, потерявший память и пытающийся на пути вглубь Зоны выяснить, что с ним произошло.",
+      "description_en": "The game is set in an alternative reality, where a second disaster of mysterious origin occurred at the Chernobyl Exclusion Zone, causing strange changes in the area around it. The game features a non-linear storyline and includes role-playing gameplay elements such as trading and two-way communication with non-player characters."
+    }
+  ],
+  "arcade": [
+    {
+      "name": "Xenoblade Chronicles",
+      "track_name": "Prologue A",
+      "track_link": "assets/Xenoblade Chronicles.mp3",
+      "image": "assets/Xenoblade Chronicles.jpg",
+      "description_ru": "Действие Xenoblade Chronicles разворачивается в мире, в котором не существовало ничего, кроме безграничного океана",
+      "description_en": "Xenoblade Chronicles takes place on the frozen bodies of two warring titans, the Bionis and the Mechonis. The people of Bionis, including the human-like Homs, are in a perpetual war with the Mechon machine race of Mechonis"
+    },
+    {
+      "name": "Duck Tales - Remastered",
+      "track_name": "Title",
+      "track_link": "assets/ducktales.mp3",
+      "image": "assets/ducktales.jpg",
+      "description_ru": "это красочный, нарисованный вручную ремейк одной из самых милых сердцу 8-битных игр всех времен. Возвращайтесь в золотую эру видеоигр, но с таким уровнем детализации, который удовлетворит в равной мере как самых ярых поклонников диснеевских мультиков, так и фанатов ретро-игр от Capcom.",
+      "description_en": "The Beagle Boys attempt another raid on Scrooge's money bin, with Baggy, Burger and Bouncer Beagle capturing Huey, Dewey and Louie. After Scrooge rescues them, he finds Big Time Beagle in his office with a painting in his hands. With the help of Duckworth, Big Time is defeated and retreats. The painting reveals the locations of five treasures, and Scrooge wastes no time to set out for them."
+    },
+    {
+      "name": "Super Mario 64",
+      "track_name": "Title Theme",
+      "track_link": "assets/Super Mario 64.mp3",
+      "image": "assets/Super Mario 64.jpg",
+      "description_ru": "Однажды Принцесса Пич позвала Марио в свой замок с предложением поесть испечённый ею торт и выпить чаю. Марио приходит в замок и слышит громкий хохот Боузера. Марио встречает одного из Тоадов, и тот говорит ему, что Боузер похитил принцессу и звёзды замка, чтобы создать свой мир в картинах и стенах, и не выпускает никого, чтобы они не позвали за помощью. Марио отправляется в рисунки и находит все 120 звёзд. После финального сражения с Боузером Принцесса Пич благодарит Марио, и они вместе идут пить чай",
+      "description_en": "It is the first Super Mario game to feature 3D gameplay, combining traditional Super Mario gameplay, visual style, and characters in a large open world. In the game"
+    },
+    {
+      "name": "The Legend of Zelda Breath of the Wild",
+      "track_name": "Battle 1",
+      "track_link": "assets/The Legend of Zelda Breath of the Wild.mp3",
+      "image": "assets/The Legend of Zelda Breath of the Wild.jpg",
+      "description_ru": "Сюжет Breath of the Wild походит на истории всех прошлых игр серии. Нам вновь предстоит спасти Зельду и Хайрул от древнего зла. Линку сообщают, что сто лет назад на королевство напал давно знакомый монстр Ганон. Принцесса пока что сдерживает тьму, однако ее силы на исходе. Еще чуть-чуть, и Хайрул окажется обречен.",
+      "description_en": "Similar to the original 1986 Legend of Zelda, players are given minimal instruction and can explore the open world freely. Tasks include collecting various items and gear to aid in objectives such as puzzle-solving or side quests. The world features minimal structure and is designed to encourage exploration and experimentation, and the main story quest can be completed in a nonlinear fashion."
+    },
+    {
+      "name": "Donkey Kong Country Tropical Freeze",
+      "track_name": "Tropical Freeze",
+      "track_link": "assets/Donkey Kong Country Tropical Freeze.mp3",
+      "image": "assets/Donkey Kong Country Tropical Freeze.jpg",
+      "description_ru": "Вместе с Донки Конгом, Дидди Конгом, Дикси Конгом и Крэнки Конгом плавайте, прыгайте, качайтесь на лианах и исследуйте острова, полные опасностей, спрятанных бонусов и незабываемых сражений с боссами! Используйте уникальные приемы каждого персонажа, чтобы исследовать все острова вдоль и поперек, найти особые предметы и даже потайные выходы.",
+      "description_en": "Donkey Kong and his family must venture across five islands to save their home, Donkey Kong Island, after it is frozen over by the villainous Snowmads—a group of invaders from the northern seas"
+    },
+    {
+      "name": "Splatoon",
+      "track_name": "Splattack",
+      "track_link": "assets/Splatoon.mp3",
+      "image": "assets/Splatoon.jpg",
+      "description_ru": "Персонажами игры являются «инклинги»: существа, которые могут менять свою форму между гуманоидом и кальмаром, а также прятаться и плавать по окрашенным чернилами поверхностям, предварительно закрашивая их при помощи различного оружия, такого как автоматы, ведра или кисти.",
+      "description_en": "Set in a post-apocalyptic Earth inhabited by anthropomorphic marine animals, the series centers around fictional cephalopods known as Inklings and Octolings – based on squids and octopuses respectively – which can transform between humanoid and cephalopod forms at will. "
+    }
+  ],
+  "strategy": [
+    {
+      "name": "Plants vs. Zombies",
+      "track_name": "Crazy Dave (Intro Theme)",
+      "track_link": "assets/Plants vs Zombies.mp3",
+      "image": "assets/Plants vs Zombies.jpg",
+      "description_ru": "Главной целью данной игры является защита своего дома от зомби и роботов. Для этого спятивший ботаник Безумный Дейв даёт вам пакеты с семенами генномодифицированных растений и грибов, каждое из которых обладает своей способностью. В игре вам предстоит сражаться с огромным множеством разнообразных зомби, сажая плюющийся плодами Горохострел",
+      "description_en": "The player takes the role of a homeowner amid a zombie apocalypse. As a horde of zombies approaches along several parallel lanes, the player must defend the home by putting down plants, which fire projectiles at the zombies or otherwise detrimentally affect them. The player collects a currency called sun to buy plants. If a zombie happens to make it to the house on any lane, the player loses and must play through the level again"
+    },
+    {
+      "name": "Red Alert 2",
+      "track_name": "Hell March 2",
+      "track_link": "assets/redalert2.mp3",
+      "image": "assets/redalert2.jpg",
+      "description_ru": "Как и в её предшественнике, противоборствующими сторонами в игре являются Советский Союз и Альянс; помимо того, некоторые отряды и строения идентичны оригинальным из первого Red Alert, а некоторые — несколько изменились",
+      "description_en": "Red Alert 2 picks up at the conclusion of the Allied campaign of the first game. Its expansion pack is Command & Conquer: Yuri's Revenge, released a year later in 2001."
+    },
+    {
+      "name": "Command and Conquer Generals",
+      "track_name": "Main Theme",
+      "track_link": "assets/Command and Conquer Generals.mp3",
+      "image": "assets/Command and Conquer Generals.jpg",
+      "description_ru": "Сюжет игры происходит в ближайшем будущем, где мир погрузился в войну между тремя противоборствующими сторонами: США, Китай и «Global Liberating Army» (GLA) (в переводе с англ. — «Глобальная армия освобождения»). США и Китай объединяются вместе, чтобы противоборствовать экспансии GLA по всему миру.",
+      "description_en": "Command & Conquer: Generals is a real-time strategy video game and the seventh installment in the Command & Conquer series"
+    },
+    {
+      "name": "age of empires III",
+      "track_name": "Opening Trailer",
+      "track_link": "assets/age of empires III.mp3",
+      "image": "assets/age of empires III.jpg",
+      "description_ru": " Игра изображает европейскую колонизацию Америки примерно между 1492 и 1876 годами нашей эры.  В игре есть четырнадцать цивилизаций.  Age of Empires III внесла в серию несколько нововведений, в частности, с добавлением «Родного города», который сочетает в себе стратегию в реальном времени и ролевые функции.",
+      "description_en": "The game portrays the European colonization of the Americas, between approximately 1492 and 1876 AD. There are fourteen civilizations to play within the game. Age of Empires III has made several innovations in the series, in particular with the addition of the 'Home City', which combines real-time strategy and role-playing features."
+    },
+    {
+      "name": "DOTA 2",
+      "track_name": "Spoils of War",
+      "track_link": "assets/dota2.mp3",
+      "image": "assets/dota2.jpg",
+      "description_ru": "Игра изображает сражение на карте особого вида; в каждом матче участвуют две команды по пять игроков, управляющих разными «героями» — персонажами с различными наборами способностей и характеристиками. Для победы в матче команда должна уничтожить особый объект — «крепость» (он же «трон»), принадлежащий вражеской стороне, и защитить от уничтожения собственную «крепость».",
+      "description_en": "Dota 2 is played in matches between two teams of five players, with each team occupying and defending their own separate base on the map. Each of the ten players independently controls a powerful character known as a 'hero' that all have unique abilities and differing styles of play. During a match players collect experience points and items for their heroes to successfully defeat the opposing team's heroes in player versus player combat. A team wins by being the first to destroy the other team's 'Ancient', a large structure located within their base."
+    },
+    {
+      "name": "Stellaris",
+      "track_name": "Faster Than Light - Feat. Mia Stegmar",
+      "track_link": "assets/stellaris.mp3",
+      "image": "assets/stellaris.jpg",
+      "description_ru": "Основа игрового процесса игры — исследование космоса, управление государством, военное и дипломатическое взаимодействие с другими межзвёздными империями.",
+      "description_en": "Stellaris is a 4X grand strategy video game developed by Paradox Development Studio and published by Paradox Interactive. In Stellaris, players take control of an interstellar civilization on the galactic stage and are tasked with exploring, colonizing, and managing their region of the galaxy, encountering other civilizations that they can then engage in diplomacy, trade, or warfare with."
+    }
+  ],
+  "extra": [
+    {
+      "name": "This War of Mine",
+      "track_name": "Main Theme",
+      "track_link": "assets/This War of Mine.mp3",
+      "image": "assets/this_war_of_mine.jpg",
+      "description_ru": "кроссплатформенная компьютерная игра в жанре сайдскроллерного симулятора выживания, разработанная польской студией 11 bit studios. Персонажи игры — мирные граждане, пытающиеся выжить в городе, охваченном гражданской войной. Разработчики взяли за основу события осады Сараева, однако подчёркивают, что стремились показать события, которые могут произойти в любом городе",
+      "description_en": "a war survival video game developed and published by the Polish game development company 11 Bit Studios. The game differs from most war-themed video games by focusing on the civilian experience of war rather than front line combat. Characters have to make many difficult decisions in order to survive everyday dangers"
+    },
+    {
+      "name": "Need for Speed: Underground",
+      "track_name": "The only",
+      "track_link": "assets/nfsunderground.mp3",
+      "image": "assets/nfsunderground.jpg",
+      "description_ru": "Действия Need for Speed: Underground происходят в вымышленном ночном городе под названием Олимпик-Сити. По сюжету главный герой получает уважение, участвуя в уличных гонках, и старается превзойти лучшего гонщика в городе — Эдди. ",
+      "description_en": "The player races in Olympic City in a modified Honda/Acura Integra Type R sporting wide body kits and easily winning over his opponents; only to be woken up by Samantha from his sleep."
+    },
+    {
+      "name": "Hearthstone",
+      "track_name": "Pull up a chair",
+      "track_link": "assets/hearthstone.mp3",
+      "image": "assets/hearthstone.jpg",
+      "description_ru": "Как и в других коллекционных карточных играх, главной целью игрока в Hearthstone является сбор собственной карточной коллекции, которая пополняется путём покупок комплектов карт или получения их в качестве награды[8]. Матчи между игроками сводятся к разыгрыванию карт с задачей первым свести очки здоровья оппонента к нулю",
+      "description_en": "The game is a turn-based card game between two opponents, using constructed decks of 30 cards along with a selected hero with a unique power. Players use their limited mana crystals to play abilities or summon minions to attack the opponent, with the goal of destroying the opponent's hero."
+    },
+    {
+      "name": "Flatout 2",
+      "track_name": "Nickelback - Believe It Or Not",
+      "track_link": "assets/flatout2.mp3",
+      "image": "assets/flatout2.jpg",
+      "description_ru": "FlatOut 2 — это гоночная видеоигра, разработанная компанией Bugbear Entertainment и изданная Empire Interactive в Европе и Vivendi Universal Games в Северной Америке. Она является продолжением игры FlatOut 2004 года.",
+      "description_en": "FlatOut 2 is an action racing video game developed by Bugbear Entertainment and published by Empire Interactive in Europe and Vivendi Universal Games in North America. It is the sequel to the 2004 game FlatOut."
+    },
+    {
+      "name": "Frostpunk",
+      "track_name": "Frostpunk Theme",
+      "track_link": "assets/frostpunk.mp3",
+      "image": "assets/frostpunk.jpg",
+      "description_ru": "Действие игры происходит в конце XIX века (1886 год), когда во всём мире начинается постепенное похолодание. По официальной версии, это происходит из-за того, что вулканы Кракатау и Тамбора, постоянно извергаясь, выбрасывают в атмосферу огромные количества вулканической пыли, которая мешает лучам Солнца проходить через атмосферу Земли и нагревать её поверхность.",
+      "description_en": "Players take on the role of a leader in an alternate-history late 19th century, in which they must build and maintain a city during a worldwide volcanic winter, managing resources, making choices on how to survive, and exploring the area outside their city for survivors, resources, or other useful items. The game features several scenarios to undertake, each with their own stories and different challenges."
+    },
+    {
+      "name": "Parkan: The Imperial Chronicles",
+      "track_name": "Main Theme",
+      "track_link": "assets/Parkan.mp3",
+      "image": "assets/parkan.jpg",
+      "description_ru": "Космический корабль PARKAN (так в далёкие времена назывался бумеранг) отправляется на поиск пропавшего исследовательского судна и в результате аварии совершенно случайно оказывается отрезанным от окружающего мира в заброшенном звёздном секторе, в котором после опустошительной войны на выжженных планетах остались роботизированные кланы, добывающие топливо и строящие заводы по производству оружия и ремонту звездолётов",
+      "description_en": "In this first Russian-made space sim, you control the spaceship Parkan, which means boomerang, that has been sent on a rescue mission to find a lost research vessel when due to an accident it becomes stranded in a remote corner of the universe. "
+    }
+  ],
+  "interactive": [
+    {
+      "name": "The Walking Dead",
+      "track_name": "One choise",
+      "track_link": "assets/walkingdead.mp3",
+      "image": "assets/walkingdead.jpg",
+      "description_ru": "Главным героем игры является персонаж Ли Эверетт. В момент начала зомби-апокалипсиса он находится под арестом, но оказывается на свободе и борется за выживание вместе с встреченной им 8-летней девочкой по имени Клементина.",
+      "description_en": "The game takes place in the same fictional world as the comic, with events occurring shortly after the onset of the zombie apocalypse in Georgia. However, most of the characters are original to this game, which centers on university professor and convicted criminal Lee Everett, who rescues and subsequently takes care of a young girl named Clementine. "
+    },
+    {
+      "name": "Beyond Two Souls",
+      "track_name": "The Experiment",
+      "track_link": "assets/beyondtwosouls.mp3",
+      "image": "assets/beyondtwosouls.jpg",
+      "description_ru": "История игры разворачивается вокруг двух основных персонажей — Джоди Холмс и бесплотной сущности по имени Айден: отдельная душа, связанная с Джоди с самого рождения. Джоди, которую сыграла актриса Эллен Пейдж, обладает сверхъестественными способностями благодаря своей психической связи с Айденом.",
+      "description_en": "The game features Jodie Holmes, one of two player characters. The other is an incorporeal entity named Aiden: a separate soul linked to Jodie since birth. Jodie, who is portrayed by actor Elliot Page, possesses supernatural powers through her psychic link to Aiden, growing from adolescence to adulthood while learning to control Aiden and the powers they share."
+    },
+    {
+      "name": "Until Dawn",
+      "track_name": "O Death",
+      "track_link": "assets/untildawn.mp3",
+      "image": "assets/untildawn.jpg",
+      "description_ru": "это игра в жанре интерактивной драмы, в которой игрок управляет восемью молодыми людьми, которые должны выжить на горе Блэквуд, пока на рассвете они не будут спасены. Игровой процесс состоит из комбинации сюжетных сцен и исследований с видом от третьего лица.",
+      "description_en": "Players assume control of eight young adults who have to survive on Blackwood Mountain when their lives are threatened. The game features a butterfly effect system in which players must make choices that may change the story. All playable characters can survive or die, depending on the choices made. "
+    },
+    {
+      "name": "Detroit Become Human",
+      "track_name": "Little One",
+      "track_link": "assets/detroitbecomehuman.mp3",
+      "image": "assets/detroitbecomehuman.jpg",
+      "description_ru": "Действие игры происходит в недалёком будущем, где существуют серийно выпускаемые андроиды — роботы-слуги, почти неотличимые от людей. Машины должны беспрекословно подчиняться своим хозяевам, но некоторые из них в результате программного сбоя становятся «девиантами» с собственной волей.",
+      "description_en": "The plot follows three androids: Kara (Valorie Curry), who escapes her owner to explore her newfound sentience and protect a young girl; Connor (Bryan Dechart), whose job is to hunt down sentient androids; and Markus (Jesse Williams), who devotes himself to releasing other androids from servitude."
+    },
+    {
+      "name": "Heavy Rain",
+      "track_name": "Last Breath",
+      "track_link": "assets/heavyrain.mp3",
+      "image": "assets/heavyrain.jpg",
+      "description_ru": "В основе сюжета — детективно-драматическая история о четырёх героях, расследующих дело Мастера Оригами — серийного убийцы, который похищает своих жертв в продолжительную дождливую погоду и оставляет на месте преступления фигурку оригами",
+      "description_en": "The game features four protagonists involved with the mystery of the Origami Killer, a serial murderer who uses extended periods of rainfall to drown his victims. The player interacts with the game by performing actions highlighted on screen related to motions on the controller, and in some cases, performing a series of quick time events. The player's decisions and actions during the game affect the narrative."
+    },
+    {
+      "name": "Life is Strange",
+      "track_name": "To All Of You",
+      "track_link": "assets/lifeisstrange.mp3",
+      "image": "assets/lifeisstrange.jpg",
+      "description_ru": "Действие игры происходит в октябре 2013 года. После пяти лет отсутствия 18-летняя Максин (Макс) Колфилд возвращается в родной город Аркадия-Бэй в штате Орегон, где её приняли в престижную Академию Блэквелл. Здесь она встречает свою давнюю подругу Хлою Прайс, отец которой погиб в автокатастрофе незадолго до переезда Макс в Сиэтл. После отъезда Макс, убитая горем Хлоя нашла поддержку в лице девушки Рэйчел Эмбер, которая таинственно исчезает за полгода до возвращения Макс.",
+      "description_en": "Maxine 'Max' Caulfield returns to her hometown of Arcadia Bay, Oregon, where she witnesses childhood friend Chloe Price being shot in the school bathroom. The incident triggers Max's abilities to rewind time, allowing her to save Chloe from the gunman. As the two friends begin to reconnect, Max has visions of a violent storm approaching Arcadia Bay, and uses her newfound powers to help Chloe track down her missing friend Rachel Amber."
+    }
+  ],
+  "rpg": [
+    {
+      "name": "Transistor",
+      "track_name": "The Spine",
+      "track_link": "assets/The Spine.mp3",
+      "image": "assets/transistor.jpg",
+      "description_ru": "Transistor — компьютерная игра в жанре Action/RPG, разработанная и изданная студией Supergiant Games.",
+      "description_en": "Transistor is an action role-playing video game developed and published by Supergiant Games."
+    },
+    {
+      "name": "The Witcher 3: Wild Hunt",
+      "track_name": "Wolven Storm",
+      "track_link": "assets/Wolven Storm.mp3",
+      "image": "assets/witcher3.jpg",
+      "description_ru": "В центре сюжета новое вторжение Империи Нильфгаард, поиски Цири и конфликт с Дикой Охотой. Повествование не делится на главы, как в предыдущих играх, что стало осуществимым благодаря новому движку. Сюжет предусматривает 36 финальных состояний мира, к которым могут привести действия игрока.",
+      "description_en": "The game takes place in a fictional fantasy world based on Slavic mythology. Players control Geralt of Rivia, a monster slayer for hire known as a Witcher, and search for his adopted daughter, who is on the run from the otherworldly Wild Hunt."
+    },
+    {
+      "name": "Mass Effect 3",
+      "track_name": "I Am Alive And I Am Not Alone",
+      "track_link": "assets/masseffect3.mp3",
+      "image": "assets/masseffect3.jpg",
+      "description_ru": "Mass Effect 3 является заключительной частью трилогии о противостоянии Капитана Шепард(а) и команды космического корабля «Нормандия» расе Жнецов.",
+      "description_en": "he game is set within the Milky Way galaxy in 2186, where galactic civilization is invaded by a highly advanced machine race of synthetic-organic starships known as Reapers. It concludes the story of Commander Shepard, an elite human soldier who is tasked with forging alliances between species for the war."
+    },
+    {
+      "name": "Elden Ring",
+      "track_name": "Elden Ring",
+      "track_link": "assets/eldenring.mp3",
+      "image": "assets/eldenring.jpg",
+      "description_ru": "Действие игры происходит в Междуземье — стране «за завесой тумана», которой с давних пор правила королева Марика Вечная. В Междуземье воля его правителей — богов и полубогов — определяет саму реальность.",
+      "description_en": "Set in an open world, players are allowed to freely explore the Lands Between and its six main areas; these locations range from Limgrave, an area featuring grassy plains and ancient ruins, to Caelid, a wasteland home to undead monsters"
+    },
+    {
+      "name": "Fallout 3",
+      "track_name": "Main theme",
+      "track_link": "assets/fallout3.mp3",
+      "image": "assets/fallout3.jpg",
+      "description_ru": "Действие Fallout 3 происходит в том же постапокалиптическом мире, что и в других частях серии Fallout, в 2277 году — спустя 200 лет после ядерной войны 2077 года. Как и в предыдущих играх серии, в Fallout 3 фигурирует сеть подземных убежищ, построенная корпорацией Vault-Tec, как заявлялось, для спасения некоторой части населения Америки от последствий войны.",
+      "description_en": "The game is set within a post-apocalyptic, open world environment that encompasses a scaled region consisting of the ruins of Washington, D.C., and much of the countryside to the north and west of it, referred to as the Capital Wasteland."
+    },
+    {
+      "name": "The Elder Scrolls V: Skyrim",
+      "track_name": "Dragonborn",
+      "track_link": "assets/skyrim.mp3",
+      "image": "assets/skyrim.jpg",
+      "description_ru": "Действие Skyrim происходит в вымышленной провинции Скайрим на материке Тамриэль на планете Нирн спустя двести лет после событий предыдущей игры серии — The Elder Scrolls IV: Oblivion. Основная сюжетная линия игры связана с появлением в Скайриме могущественного дракона Алдуина; на главного героя, «Драконорождённого», возложена задача остановить возвращение драконов и сразить Алдуина.",
+      "description_en": "Its main story focuses on the player's character, the Dragonborn, on their quest to defeat Alduin the World-Eater, a dragon who is prophesied to destroy the world. Over the course of the game, the player completes quests and develops the character by improving skills. The game continues the open world tradition of its predecessors by allowing the player to travel anywhere in the game world at any time, and to ignore or postpone the main storyline indefinitely."
+    }
+  ]
+}

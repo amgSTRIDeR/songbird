@@ -1,0 +1,45 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the button component.
+// -----------------------------------------------------------------------------
+
+
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: calc(16.753vw + 6.39px);
+    height: calc(2.062vw + 15.40px);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+
+    text-transform: uppercase;
+    font-size: calc(1.482vw + 7.26px);
+
+    background: rgba(252, 82, 3, 0.629);
+    color: #FFFFFF;
+    border-radius: calc(1.289vw + 0.88px);
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+        background: rgb(252, 82, 3);
+    }
+
+    &:active {
+        background: rgba(0, 0, 0, 0.507);
+    }
+
+    &:disabled {
+        background: gray;
+    }
+
+    -webkit-touch-callout: none;
+    -webkit-user-select: none; 
+     -khtml-user-select: none; 
+       -moz-user-select: none; 
+        -ms-user-select: none; 
+            user-select: none;
+}

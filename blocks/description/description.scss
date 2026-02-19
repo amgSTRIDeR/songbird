@@ -1,0 +1,181 @@
+.descr-section {
+  position: relative;
+
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  height: 50vw;
+  width: 100%;
+  padding-right: 5%;
+  padding-left: 5%;
+  margin-left: auto;
+  margin-right: auto;
+
+  @media (max-width: 750px) {
+    flex-direction: column;
+  }
+}
+
+.descr-section_theme-color_dark {
+  background-color: #141c24;
+}
+
+.descr-section_theme-color_light {
+  background-color: #ffffff;
+}
+
+.descr-section__text-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  order: 1;
+  width: 45%;
+  height: 100%;
+
+  @media (max-width: 750px) {
+    width: 100%;
+    align-items: center;
+  }
+}
+
+.descr-section__header {
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-size: calc(0.130vw + 13.53px);
+  text-transform: capitalize;
+}
+
+.descr-section__header_theme-color_dark {
+  color: #57d6ff;
+}
+
+.descr-section__header_theme-color_light {
+  color: #0443f2;
+}
+
+.descr-section__header_theme-color_dark::before {
+  position: absolute;
+  content: "";
+  top: 10px;
+  left: -70px;
+
+  width: 50px;
+  height: 1px;
+  background-color: #57d6ff;
+}
+
+.descr-section__header_theme-color_light::before {
+  position: absolute;
+  content: "";
+  top: 13px;
+  left: -70px;
+
+  width: 50px;
+  height: 1px;
+  background-color: #0443f2;
+}
+
+.descr-section__header_lang_ru::after {
+  content: "викторина";
+}
+
+.descr-section__header_lang_en::after {
+  content: "Quiz";
+}
+
+.descr-section__desription-header {
+  margin: 0 0 2vw 0;
+
+  font-family: "Aire Exterior", sans-serif;
+  font-size: calc(0.519vw + 29.13px);
+}
+
+.descr-section__desription-header_lang_ru::after {
+  content: "Как это работает";
+}
+
+.descr-section__desription-header_lang_en::after {
+  content: "How it works";
+}
+
+.descr-section__desription-header_theme-color_dark {
+  color: #ffffff;
+}
+
+.descr-section__desription-header_theme-color_light {
+  color: #141c24;
+}
+
+.descr-section__game-descr {
+  margin: 0 0 2vw 0;
+
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-size: calc(0.519vw + 12.13px);
+
+  opacity: 0.8;
+}
+
+.descr-section__game-descr_lang_ru::after {
+  content: "Вам будет предложен отрывок музыкальной композиции присутствубщей в одной из видеоигр. За каждую правильно отгаданную видеоигру с первой попытки вы получите 5 баллов. Максимальное число баллов за викторину - 30 баллов";
+}
+
+.descr-section__game-descr_lang_en::after {
+  content: "You will be offered an excerpt of the musical composition present in one of the video games. For each correctly guessed video game on the first attempt, you will receive 5 points. The maximum number of points for the quiz is 30 points";
+}
+
+.descr-section__game-descr_theme-color_dark {
+  color: #ffffff;
+}
+
+.descr-section__game-descr_theme-color_light {
+  color: #141c24;
+}
+
+.descr-section__website-descr {
+  margin: 0;
+
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  font-size: calc(0.519vw + 12.13px);
+
+  opacity: 0.8;
+
+  @media (max-width: 750px) {
+    display: none;
+  }
+}
+
+.descr-section__website-descr_lang_ru::after {
+  content: "Так же на сайте присутствуют разделы 'Результаты' в котором вы можете ознакомиться с таблицей лидеров и 'Коллекция' содержащая полный список игр и композиций используемых в викторине с кратким описанием";
+}
+
+.descr-section__website-descr_lang_en::after {
+  content: "Also on the site there are sections 'Results' in which you can see the leaderboard and 'Collection' containing a complete list of games and songs used in the quiz with a brief description";
+}
+
+.descr-section__website-descr_theme-color_dark {
+  color: #ffffff;
+}
+
+.descr-section__website-descr_theme-color_light {
+  color: #141c24;
+}
+
+.descr-section__img {
+  width: 45%;
+  height: 100%;
+
+  background-image: url("../../assets/img/soundwaves.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+
+  @media (max-width: 750px) {
+    display: none;
+  }
+}
